@@ -31,4 +31,4 @@ An interactive terminal emulator rendering interface built in Rust. It utilizes 
 ---
 
 ## License
-This project is proprietary and confidential. Property of Humanity Co.
+This project is proprietary and confidential. 
